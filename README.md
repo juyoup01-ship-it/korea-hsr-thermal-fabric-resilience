@@ -1,7 +1,8 @@
+[README.md](https://github.com/user-attachments/files/36799428/README.md)
 # High-Speed Rail Thermal Insulation Fabric & Climate Resilience Model
 
-Reproducible Python code accompanying the *Communications Earth & Environment* manuscript:
-**"Track orientation and passive thermal insulation fabrics govern high-speed rail climate resilience under warming"**
+Reproducible Python code accompanying the *Nature Sustainability* manuscript:
+**"Water-free thermal fabrics and track orientation enable sustainable high-speed rail climate resilience"**
 Authors: Donghoon Kang, Ph.D. (Korea Railroad Research Institute; ORCID: 0000-0002-7356-1082) & Juyeop Park (KRRI / Hanyang University)
 
 ## Contents
@@ -20,7 +21,8 @@ pip install -r requirements.txt
 ```
 
 ## Input Data
-Place the accompanying source workbook (`06_Source_Data_29Segments_SSP.xlsx`) and field dataset (`./data/jungbu_naeryuk_2025_daily.xlsx`) relative to the repository root before running scripts.
+Place the accompanying source workbook (`06_Source_Data_NatureSustainability.xlsx`) and field dataset (`./data/jungbu_naeryuk_2025_daily.xlsx`) relative to the repository root before running scripts.
 
 ## License
 Released under the MIT License (see `LICENSE`).
+- `sustainability_cobenefits.py`: Water–energy–carbon co-benefits and kinematic passenger delay-hours across IPCC AR6 SSPs.
